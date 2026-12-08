@@ -1,0 +1,24 @@
+*.exe
+*.inp
+*.out
+
+# Bỏ qua tất cả mọi thứ
+*
+# Giữ lại tất cả thư mục để Git tiếp tục quét bên trong
+!*/
+# Giữ lại tất cả file có phần mở rộng (có dấu chấm)
+!*.*
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
